@@ -9,6 +9,7 @@ This hypothetical course will explore different applications of Python programmi
 
 ### Our programming language:
 Python 3 (https://www.python.org/)
+
 ![Python Logo](https://www.python.org/static/opengraph-icon-200x200.png)
 
 ### Our development environment:
