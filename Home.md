@@ -9,11 +9,14 @@ This hypothetical course will explore different applications of Python programmi
 
 ### Our programming language:
 Python 3 (https://www.python.org/)
+![Python Logo](https://www.python.org/static/opengraph-icon-200x200.png)
 
 ### Our development environment:
 Google Colaboratory (https://research.google.com/colaboratory/faq.html)
-
+![Google Colaboratory Logo](https://avatars0.githubusercontent.com/u/33467679?s=200&v=4)
 ### Course Resources
 https://github.com/
+
 https://stackoverflow.com/questions/tagged/python
+
 https://stackoverflow.com/questions/tagged/google-colaboratory
