@@ -1,4 +1,4 @@
-Welcome to the Digital Biogeography wiki!
+Welcome to the Digital Biogeography.
 
 This course will explore applications of Python programming to biogeography and terrestrial ecology research. Students will gain skills developing programs to process, analyze, and visualize remotely sensed and field-based data. Significant emphasis will be placed on quantitative analyses and aesthetic visualizations.   
 
