@@ -13,7 +13,7 @@ Python 3 (https://www.python.org/)
 
 ### Our development environment:
 Google Colaboratory (https://research.google.com/colaboratory/faq.html)
-![Google Colaboratory Logo](https://avatars0.githubusercontent.com/u/33467679?s=200&v=4)
+![Google Colaboratory Logo](https://colab.research.google.com/img/colab_favicon_256px.png)
 ### Course Resources
 https://github.com/
 
