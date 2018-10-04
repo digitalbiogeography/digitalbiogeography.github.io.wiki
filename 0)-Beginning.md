@@ -20,4 +20,4 @@ https://research.google.com/colaboratory/faq.html
 ![Google Colaboratory Logo](https://colab.research.google.com/img/colab_favicon_256px.png)
 
 ### Course Resources
-https://github.com <br/> https://stackoverflow.com/questions/tagged/python </br> https://stackoverflow.com/questions/tagged/google-colaboratory
+https://github.com <br/> https://stackoverflow.com/questions/tagged/python <br/>https://stackoverflow.com/questions/tagged/google-colaboratory
