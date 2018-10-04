@@ -1,1 +1,1 @@
-Written by Alex Pakalniskis
+Curated by Alex Pakalniskis
