@@ -4,7 +4,7 @@ Drawing on interdisciplinary techniques from data science and geographic informa
 
 Students will gain skills developing programs to automate downloading, processing, analysis, and visualization of remotely sensed and field-based data. 
 
-Significant emphasis will be placed on writing and quantitative analyses.    
+Significant emphasis will be placed on the use of writing and web technologies to share methods and results.    
 
 ### What you'll need for the course:
 * Access to a computer with an internet connection and a web browser
