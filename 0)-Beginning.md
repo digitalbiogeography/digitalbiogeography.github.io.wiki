@@ -4,8 +4,9 @@ This hypothetical course will explore different applications of Python programmi
 
 ### What you'll need:
 * Access to a computer with an internet connection and a web browser
-* A Google account (i.e. Gmail)
-* A GitHub account
+* A Google account -- https://accounts.google.com/SignUp
+* A GitHub account -- https://github.com/join
+
 
 ### Our programming language:
 Python 3 
@@ -19,8 +20,6 @@ https://research.google.com/colaboratory/faq.html
 ![Google Colaboratory Logo](https://colab.research.google.com/img/colab_favicon_256px.png)
 
 ### Course Resources
-https://github.com/
-
+https://github.com
 https://stackoverflow.com/questions/tagged/python
-
 https://stackoverflow.com/questions/tagged/google-colaboratory
