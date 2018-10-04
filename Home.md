@@ -8,13 +8,16 @@ This hypothetical course will explore different applications of Python programmi
 * A GitHub account
 
 ### Our programming language:
-Python 3 (https://www.python.org/)
+Python 3 
+https://www.python.org/
 
 ![Python Logo](https://www.python.org/static/opengraph-icon-200x200.png)
 
 ### Our development environment:
-Google Colaboratory (https://research.google.com/colaboratory/faq.html)
+Google Colaboratory 
+https://research.google.com/colaboratory/faq.html
 ![Google Colaboratory Logo](https://colab.research.google.com/img/colab_favicon_256px.png)
+
 ### Course Resources
 https://github.com/
 
