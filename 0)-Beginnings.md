@@ -1,8 +1,8 @@
-Welcome to the digitalbiogeography.github.io wiki!
+Welcome to the Digital Biogeography wiki!
 
-This hypothetical course will explore different applications of Python programming to biogeography and terrestrial ecology research. Students will gain skills developing programs to process, analyze, and visualize remotely sensed data. Emphasis will be placed on quantitative analyses and aesthetic visualizations.   
+This course will explore applications of Python programming to biogeography and terrestrial ecology research. Students will gain skills developing programs to process, analyze, and visualize remotely sensed and field-based data. Significant emphasis will be placed on quantitative analyses and aesthetic visualizations.   
 
-### What you'll need:
+### What you'll need for the course:
 * Access to a computer with an internet connection and a web browser
 * A Google account -- https://accounts.google.com/SignUp
 * A GitHub account -- https://github.com/join
