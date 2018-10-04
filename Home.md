@@ -12,3 +12,8 @@ Python 3 (https://www.python.org/)
 
 ### Our development environment:
 Google Colaboratory (https://research.google.com/colaboratory/faq.html)
+
+### Course Resources
+https://github.com/
+https://stackoverflow.com/questions/tagged/python
+https://stackoverflow.com/questions/tagged/google-colaboratory
